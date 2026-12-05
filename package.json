@@ -1,5 +1,6 @@
 {
 	"name": "blogsmith-free",
+        "packageManager": "pnpm@10.13.1",
 	"type": "module",
 	"version": "5.1.0",
 	"scripts": {
