@@ -1,9 +1,10 @@
 ---
-title: "Sobre a Vitrine dos Fones"
-description: "Conheça a proposta editorial da Vitrine dos Fones e como organizamos nossos guias e comparativos."
+title: "Página antiga"
+description: "Página antiga substituída pela versão em português."
+draft: true
 ---
 
-# Vitrine dos Fones
+# Página antiga
 
 **O melhor áudio pelo preço certo.**
 
