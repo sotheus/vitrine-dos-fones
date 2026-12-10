@@ -1,8 +1,7 @@
 ---
-name: Second Author
+name: Equipe Vitrine dos Fones
 avatar: ./web-reaper.jpg
-about: >-
-  Helping you level up your web development and engineering skills.
-email: email@example.com
-authorLink: https://docs.webreaper.dev
+about: Conteúdo editorial sobre fones de ouvido, áudio, comparativos e compra consciente.
+email: nao-informado@example.invalid
+authorLink: /sobre/
 ---
