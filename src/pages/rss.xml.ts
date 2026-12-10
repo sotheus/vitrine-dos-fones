@@ -22,7 +22,9 @@ export async function GET(context) {
         title: post.data.title,
         description: post.data.description,
         pubDate: post.data.pubDate,
-        author: `${getAuthorEmail(post.data.authors[0].id)} (${getAuthorName(post.data.authors[0].id)})`,
+        author: getAuthorEmail(post.data.authors[0].id)
+          ? `${getAuthorEmail(post.data.authors[0].id)} (${getAuthorName(post.data.authors[0].id)})`
+          : getAuthorName(post.data.authors[0].id),
         customData: imageUrl
           ? `<media:content medium="image" url="${escapeXml(imageUrl)}" />`
           : "",
