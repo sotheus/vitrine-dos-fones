@@ -1,158 +1,55 @@
 ---
-title: "How to Use TSConfig Path Aliases to Improve Your Code"
-description: Enable cleaner, more readable import statements with TSConfig path aliases. Learn how to set them up and improve your TypeScript code maintainability.
-pubDate: "Aug 14 2023"
-heroImage: "./tsconfig-path-setup.jpeg"
-authors: [web-reaper]
-categories: [productivity]
+title: "Cancelamento de ruído (ANC): o que é e o que ele não faz"
+description: "Entenda a diferença entre ANC e isolamento passivo, quando o recurso ajuda e quais limites considerar."
+pubDate: "Dec 10 2026"
+heroImage: "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=1400&q=85"
+authors: [second-author]
+categories: [tecnologia, guias-de-compra]
 ---
 
-TSConfig path aliases are a powerful tool that can help you to improve the readability, maintainability, and error-proofing of your TypeScript code. This allows for easier to read clean code, and enables us to move files around without having to update import paths in every file.
+O cancelamento ativo de ruído, conhecido pela sigla **ANC** (Active Noise Cancellation), aparece em fones de várias faixas de preço. Apesar do nome, ele não elimina todos os sons ao redor nem transforma qualquer ambiente em silêncio.
 
-_This is a huge time saver._
+Entender o recurso ajuda a saber quando vale pagar a mais por ele.
 
-## What Are Path Aliases?
+## Como o ANC funciona?
 
-The goal is to replace the following import statements:
+De forma simplificada, microfones captam sons externos e o circuito do fone produz um sinal sonoro que ajuda a reduzir parte desse ruído. O resultado depende do projeto, dos microfones, do processamento e do encaixe do fone.
 
-```ts
-// relative import path
-import MyComponent from "../../../components/MyComponent";
-```
+O recurso costuma lidar melhor com sons relativamente constantes e de baixa frequência, como motores e ar-condicionado. Sons imprevisíveis, vozes próximas e ruídos agudos podem continuar audíveis.
 
-with these import statements:
+## ANC não é a mesma coisa que isolamento passivo
 
-```ts
-// alias import path
-import MyComponent from "@components/MyComponent";
-```
+**Isolamento passivo** é a barreira física criada pelas ponteiras, almofadas e pelo formato do fone.
 
-We can do this with a `tsconfig.json` or `jsconfig.json` file. We will be using TypeScript in this post.
+**ANC** é a redução eletrônica de determinados ruídos captados pelos microfones.
 
-## How To Setup Path Aliases
+Os dois recursos podem trabalhar juntos. Um encaixe ruim prejudica o isolamento e também pode comprometer a experiência geral, mesmo quando o fone oferece ANC.
 
-### Adding Path Aliases To Your TSConfig File
+## Quando o ANC pode ser útil?
 
-We need to update our `tsconfig.json` file to enable aliases. We will add a `paths` and `baseUrl` property to the `compilerOptions` object. Each path is relative to the `baseUrl`.
+- Em viagens de ônibus, trem ou avião.
+- Em escritórios com ruído contínuo.
+- Em ambientes com ventilação ou motores.
+- Para ouvir conteúdo em volume moderado, quando o ruído constante atrapalha.
 
-This will tell TypeScript to replace the alias with the actual path when compiling the code.
+A utilidade varia de pessoa para pessoa e de ambiente para ambiente.
 
-```json
-{
-	"compilerOptions": {
-		"baseUrl": ".", // root of your "paths" below. Required if "paths" is defined
-		"paths": {
-			"@components/*": ["src/components/*"] // enables us to use @components/MyComponent
-		}
-	}
-}
-```
+## Quais são os limites?
 
-### Using Path Aliases In Your Code
+1. Não garante silêncio completo.
+2. Pode ser menos eficiente com vozes e sons repentinos.
+3. Pode consumir mais bateria.
+4. Alguns modelos oferecem modos de transparência e níveis diferentes de cancelamento; outros têm controles mais simples.
+5. A sensação de pressão ou desconforto varia entre usuários.
 
-Now in all of your source files, you can import components like this:
+## O que conferir antes de comprar um fone com ANC?
 
-```ts
-// Without path aliases
-import Hero from "../../../components/Hero";
-import Footer from "../../../components/Footer";
+Leia avaliações sobre o desempenho em situações parecidas com as suas. Verifique se o cancelamento pode ser ajustado, se existe modo ambiente, quanto a bateria dura com ANC ligado e se o encaixe é confortável.
 
-// With path aliases
-import Hero from "@components/Hero";
-import Footer from "@components/Footer";
-```
+Desconfie de promessas absolutas como "elimina todo o ruído". Compare demonstrações e análises independentes, não apenas a descrição comercial.
 
-<Admonition variant="info">
-	Frameworks like Astro and Next.js ship with built-in typescript support,
-	although you may have to create the file `tsconfig.json`. Consult your
-	framework's documentation for more information.
-</Admonition>
+## ANC vale o investimento?
 
-## Why Should I Do This?
+Pode valer se você passa bastante tempo em locais barulhentos e se o modelo escolhido oferece bom encaixe e desempenho adequado. Se usa o fone principalmente em casa ou em ambientes silenciosos, talvez seja melhor priorizar conforto, qualidade de áudio e microfone.
 
-Let's say we have the following file structure:
-
-```
-.
-└── src/
-    ├── components/
-    │   ├── Hero.tsx
-    │   └── Footer.tsx
-    └── pages/
-        ├── index.tsx
-        └── solutions.tsx
-```
-
-### Annoying Relative Imports
-
-If we want to import `Hero.tsx` and `Footer.tsx` into `index.tsx` and `solutions.tsx`, we would need the following import statements:
-
-```ts
-import Hero from "../components/Hero";
-import Footer from "../components/Footer";
-```
-
-### Refactoring Relative Imports
-
-Now lets say we want to refactor. We now have multiple "solutions" and want to have each on their own page, and have them under a `solutions` directory. The file structure now looks like:
-
-```
-.
-└── src/
-    ├── components/
-    │   ├── Hero.tsx
-    │   └── Footer.tsx
-    └── pages/
-        ├── index.tsx
-        └── solutions/
-            ├── solution.tsx
-            └── solution2.tsx
-```
-
-Now we have to update the import paths of `solution.tsx`:
-
-```ts
-import Hero from "../../components/Hero";
-import Footer from "../../components/Footer";
-```
-
-You can see how this makes refactoring more of a chore. We have to update the import paths in every file that imports these components. This is a huge time sink and can lead to bugs if you forget to update the import paths.
-
-### Alias Imports Version
-
-Alternatively, if from the start we were using aliases, we would not have to update any files using the components. This is far better for maintainability:
-
-```ts
-import Hero from "@components/Hero";
-import Footer from "@components/Footer";
-```
-
-<Admonition variant="info">
-	With this method, _every_ file that needs to import these components will
-	import them the same way. This makes it easier to move files around without
-	having to update import paths.
-</Admonition>
-
-## Additional Paths
-
-This can be extended to any number of path aliases. Some other potential ones you might use:
-
-```json
-{
-	"compilerOptions": {
-		"baseUrl": ".",
-		"paths": {
-			"@config/*": ["src/data/*"],
-			"@js/*": ["src/js/*"],
-			"@layouts/*": ["src/layouts/*"],
-			"@components/*": ["src/components/*"],
-			"@assets/*": ["src/assets/*"]
-		}
-	}
-}
-```
-
-<Admonition variant="tip">
-	When updating `tsconfig.json`, you may need to restart your editor for the
-	changes to take effect.
-</Admonition>
+**Resumo:** ANC é uma ferramenta útil, mas não é mágica. Entenda seus limites e escolha de acordo com seu ambiente e orçamento.
