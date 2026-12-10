@@ -14,8 +14,8 @@ const siteData: SiteDataProps = {
   useViewTransitions: true,
   author: {
     name: "Equipe Vitrine dos Fones",
-    email: "nao-informado@example.invalid",
-    twitter: "vitrinedosfones",
+    email: "",
+    twitter: "",
   },
   defaultImage: {
     src: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=85",
