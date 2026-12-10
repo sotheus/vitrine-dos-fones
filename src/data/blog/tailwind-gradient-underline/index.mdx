@@ -1,65 +1,56 @@
 ---
-title: "Creating a Gradient Underline with Tailwind CSS"
-description: "This is a short post on how to create a gradient underline with Tailwind CSS to separate sections of your page, or just to make your links look cool!"
-pubDate: "Jul 10 2023"
-heroImage: "./tailwind-gradient-underline.jpeg"
+title: "Como escolher um fone Bluetooth: 7 pontos que realmente importam"
+description: "Um guia prático para comparar fones sem fio além da aparência e das promessas da embalagem."
+pubDate: "Dec 10 2026"
+heroImage: "https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=1400&q=85"
 authors: [web-reaper]
-categories: [cool code]
+categories: [guias-de-compra, custo-beneficio]
 ---
 
-This is a short post on how to create a gradient underline with Tailwind CSS to separate sections of your page, or just to make your links look cool! I'll explain the code below, but if you just want to see the code, you can skip to the end.
+Escolher um fone Bluetooth parece simples até começar a comparar dezenas de modelos. Números de bateria, versões de Bluetooth, cancelamento de ruído e promessas de áudio podem confundir mais do que ajudar.
 
-## What is a gradient underline?
+Use estes sete critérios para organizar a escolha e evitar pagar por recursos que você não vai aproveitar.
 
-It looks like this!
+## 1. Defina onde vai usar
 
-<div class="relative pb-4">
-	<span class="absolute inset-x-1 -bottom-px h-px bg-gradient-to-r from-sky-500/0 via-sky-500/70 to-sky-500/0"></span>
-</div>
+Para academia, estabilidade e resistência ao suor podem ser importantes. Para transporte público, isolamento e ANC podem ajudar. Para reuniões, o microfone ganha prioridade. Para assistir vídeos, vale verificar latência e compatibilidade.
 
-## How to create a gradient underline
+## 2. Escolha o formato adequado
 
-We create this as an `absolute` positioned element, which requires the parent element to be `relative`. This allows us to position the element relative to the parent (surpise). In this case we are going to have it underline the parent element, although you could adjust this positioning.
+- **TWS/intra-auricular:** compacto e fácil de transportar.
+- **Over-ear:** envolve as orelhas e pode ser confortável para sessões longas, dependendo do ajuste.
+- **On-ear:** apoia sobre as orelhas e costuma ser mais compacto que o over-ear.
 
-### Gradient underline color
+O formato ideal depende do encaixe e da sua preferência, não apenas da ficha técnica.
 
-We're going to use the `bg-gradient-to-r` utility to create a gradient from left to right. Direction really doesn't matter, the point is that it's a gradient. For the starting color we're going to make it transparent, go to your desired color, and go back to transparent. We can do this with the utilities `bg-gradient-to-r from-sky-500/0 via-sky-500/70 to-sky-500/0`. This will create a gradient from transparent to `sky-500` to transparent. You can adjust the opacity of the middle color to whatever you want. I chose `70` because it looked good to me.
+## 3. Entenda a autonomia anunciada
 
-### Gradient underline height
+Veja se a marca informa a duração por carga, a duração total com estojo ou a autonomia com recursos desligados. Volume alto, chamadas e cancelamento de ruído podem reduzir o tempo real.
 
-Let's set the height of the underline to `h-px`. This will make it 1px tall. You can adjust this to whatever you want.
+## 4. Não confunda isolamento com ANC
 
-### Positioning the gradient underline
+O isolamento passivo vem do encaixe físico. O cancelamento ativo usa processamento eletrônico e microfones para reduzir determinados ruídos. Um bom encaixe continua sendo importante mesmo em fones com ANC.
 
-We want the gradient underline to span the bottom edge of the parent element. So the first utility we want to use is `inset-x-0` to have it go from the left edge to the right edge, then `bottom-0` to put it at the bottom. You can find more info about these utilities in the [Tailwind Docs](https://tailwindcss.com/docs/top-right-bottom-left#placing-a-positioned-element).
+## 5. Observe o microfone
 
-If you need to adjust the vertical location of the underline, you can do so using the `bottom` utility. For instance, if you want to move it down slightly to overlap a bottom border, you can use `-bottom-px` to move it down 1px.
+Se você faz chamadas, procure gravações de voz e avaliações que mencionem uso em locais barulhentos. A descrição "microfone com redução de ruído" não substitui uma demonstração confiável.
 
-## Final code
+## 6. Confira conforto, controles e garantia
 
-### Generic gradient underline
+Veja se o fone tem ponteiras ou almofadas substituíveis, controles fáceis de usar, aplicativo compatível e assistência acessível. A garantia e a política de devolução merecem atenção antes do pagamento.
 
-Here I use the color `sky-500` from the Tailwind color palette. You can use whatever color you want.
+## 7. Compare o custo total
 
-```html
-<div class="relative">
-	<span
-		class="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-sky-500/0 via-sky-500/70 to-sky-500/0"
-	></span>
-</div>
-```
+Considere frete, acessórios, garantia e vida útil. Um modelo barato pode deixar de ser econômico se não tiver suporte ou se não atender ao seu uso.
 
-### Link underline on hover
+## Checklist rápido
 
-This is very similar to the above, but I've added a hover effect to the underline. There's also a transition because who doesn't like transitions?
+- [ ] Sei onde e por quanto tempo vou usar.
+- [ ] Escolhi o formato que se adapta melhor a mim.
+- [ ] Entendi como a autonomia foi medida.
+- [ ] Sei a diferença entre ANC e isolamento passivo.
+- [ ] Conferi avaliações de microfone e conforto.
+- [ ] Verifiquei garantia, vendedor e devolução.
+- [ ] Comparei o preço final, não só o valor anunciado.
 
-![transitions meme](./spongebob-transitions.jpeg)
-
-```html
-<button class="group relative border-2 p-2">
-	My Link!
-	<span
-		class="absolute inset-x-0 -bottom-px h-px bg-gradient-to-r from-sky-500/0 via-sky-500/70 to-sky-500/0 opacity-0 transition group-hover:opacity-100"
-	></span>
-</button>
-```
+**A regra da Vitrine:** primeiro defina o que você precisa; depois compare modelos. Assim, fica mais fácil separar recurso útil de marketing.
