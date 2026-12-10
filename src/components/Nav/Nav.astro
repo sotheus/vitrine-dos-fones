@@ -10,7 +10,7 @@ import navData from "@config/navData.json";
       <SiteLogo />
       <nav class="hidden md:block" aria-label="Navegação principal">
         <ul class="flex items-center gap-1">
-          {navData.map((navItem) => <NavLink {...navItem} />)}
+          {navData.map((navItem) => <NavLink navItem={navItem} />)}
         </ul>
       </nav>
       <div class="md:hidden"><MobileNav /></div>
