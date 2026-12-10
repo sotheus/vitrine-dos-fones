@@ -1,114 +1,34 @@
-# Welcome to Blogsmith Free!
+# Vitrine dos Fones
 
-This is a free theme for Astro created by [Cosmic Themes](https://cosmicthemes.com/). This is a great starting point with various pages, features, and utilities to help you get started with your blog.
+**O melhor áudio pelo preço certo.**
 
-[website demo](https://blogsmithfree.cosmicthemes.com/)
+A Vitrine dos Fones é um projeto editorial sobre fones de ouvido, áudio, guias de compra e comparativos. O site usa Astro e organiza os artigos em arquivos Markdown/MDX para facilitar a manutenção do conteúdo.
 
-## Quickstart
+## Conteúdo
 
-1. Fork this project to your own repository, and clone it to your local machine
-2. Install all necessary packages with `npm install` or `pnpm install`
-3. Run `npm run dev` or `pnpm dev` to start the dev server
-4. Now you can setup the site to your liking!
-   - [Style customization](https://cosmicthemes.com/docs/styles/)
-   - [Content editing](https://cosmicthemes.com/docs/content/)
-   - [Forms](https://cosmicthemes.com/docs/contact-form/)
-5. Update the site URL in `astro.config.mjs` and `/public/robots.txt` to match your domain
-6. After you're happy, update your changes to your repo and [deploy to Netlify, Vercel, Cloudflare](https://cosmicthemes.com/deployment/), or other provider of your choice
+- **Artigos:** arquivos em `src/data/blog/`.
+- **Autores/editoria:** arquivos em `src/data/authors/`.
+- **Páginas institucionais:** arquivos em `src/data/otherPages/`.
+- **Página inicial:** `src/pages/index.astro`.
+- **Identidade visual e navegação:** `src/styles/` e `src/config/`.
+- **Imagens:** imagens ilustrativas podem ser referenciadas por URL HTTPS no campo `heroImage`. Para imagens próprias, use arquivos estáticos em `public/images/`.
 
-## Code Intro
+## Publicação e desenvolvimento
 
-I have created a code tour to introduce you to the codebase. You will need the extension [Code Tour](https://marketplace.visualstudio.com/items?itemName=vsls-contrib.codetour) to view them in VSCode.
+O projeto é construído com Astro 5 e pnpm. Os comandos abaixo são destinados a quem administra o código:
 
-The source files have the following setup. Note that not all files are listed here.
-
-```
-.
-├── .tours/
-│   └── code-intro.tour
-├── public/
-│   ├── favicons/
-│   │   └── favicon.ico
-│   ├── images/
-│   └── robots.txt
-├── src/
-│   ├── assets/
-│   │   └── images/
-│   │       └── site-logo.png
-│   ├── components/
-│   │   └── Hero/
-│   │       └── Hero.astro
-│   ├── config/
-│   │   └── navData.json.ts
-│   ├── data/
-│   │   ├── authors/
-│   │   ├── blog/
-│   │   └── otherPages/
-│   ├── js/
-│   │   └── blogUtils.ts
-│   ├── layouts/
-│   │   └── BaseLayout.astro
-│   ├── pages/
-│   │   ├── index.astro
-│   │   ├── blog/
-│   │   │   ├── [...page].astro
-│   │   │   └── [...slug].astro
-│   │   ├── categories/
-│   │   │   ├── [category]/
-│   │   │   │   └── [...page].astro
-│   │   │   └── index.astro
-│   │   ├── [page].astro
-│   │   ├── 404.astro
-│   │   ├── index.astro
-│   │   └── rss.xml.ts
-│   ├── styles/
-│   │   └── global.css
-│   └── content.config.ts
-├── .gitignore
-├── .prettierrc.mjs
-├── astro.config.mjs
-├── keystatic.config.tsx
-├── netlify.toml
-├── package.json
-├── package-lock.json
-├── README.md
-└── tsconfig.json
+```bash
+pnpm install --frozen-lockfile
+pnpm dev
+pnpm build
 ```
 
-For robots like Google to see the correct sitemap, you will want to edit the `public/robots.txt` file to use your website domain.
+O fluxo de integração contínua executa a compilação de produção quando há alterações na branch de reconstrução ou em uma pull request.
 
-## Other Resources
+## Transparência editorial
 
-- See my blog post on [recommended Astro web development setup](https://cosmicthemes.com/blog/astro-web-development-setup/).
-- You can learn more information from the [theme docs](https://cosmicthemes.com/docs/) page on the [Cosmic Themes Website](https://cosmicthemes.com/).
+A Vitrine dos Fones não declara testes práticos que não tenham sido realizados e documentados. Imagens de banco de imagens são ilustrativas. Links de afiliado devem ser identificados junto à oferta.
 
-## License
+## Projeto-base e licença
 
-This project is open source and available under the [GPL-3.0 License](https://www.gnu.org/licenses/gpl-3.0.en.html).
-
-However, If you have purchased [All Access](https://cosmicthemes.com/all-access/) from Cosmic Themes, there is a no attribution required license you can view at [License details](https://cosmicthemes.com/license/).
-
-## General Astro Info
-
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory. I also frequently use `src/assets` for images when using Astro asssets for image optimization.
-
-### Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:3000`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-### Want to learn more?
-
-Feel free to check out the [Astro documentation](https://docs.astro.build).
+Este repositório começou como um fork do tema Blogsmith Free, de Cosmic Themes. Os avisos de licença e os créditos exigidos pela licença GPL-3.0 devem ser preservados.
