@@ -11,7 +11,7 @@ const { post } = Astro.props as Props;
 const { title, description, authors, pubDate, updatedDate, heroImage, categories } = post.data;
 const authorsData = await getAllAuthorsData(authors);
 ---
-<BaseLayout type="blog" title={title} description={description} heroImage={undefined} authorsData={authorsData} postFrontmatter={post.data}>
+<BaseLayout type="blog" title={title} description={description} heroImage={heroImage} authorsData={authorsData} postFrontmatter={post.data}>
   <article class="site-container pt-24 md:pt-32">
     <div class="mx-auto flex max-w-4xl flex-col items-center text-center">
       <div class="flex flex-wrap justify-center gap-3">{categories.map((category) => <Category category={category} />)}</div>
