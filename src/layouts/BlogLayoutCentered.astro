@@ -12,22 +12,22 @@ const { title, description, authors, pubDate, updatedDate, heroImage, categories
 const authorsData = await getAllAuthorsData(authors);
 ---
 <BaseLayout type="blog" title={title} description={description} heroImage={heroImage} authorsData={authorsData} postFrontmatter={post.data}>
-  <article class="site-container pt-24 md:pt-32">
+  <article class="site-container px-4 pb-16 pt-24 sm:pt-28 md:pt-32">
     <div class="mx-auto flex max-w-4xl flex-col items-center text-center">
-      <div class="flex flex-wrap justify-center gap-3">{categories.map((category) => <Category category={category} />)}</div>
-      <h1 class="mt-5 text-3xl font-extrabold leading-tight text-white md:text-5xl">{title}</h1>
-      <p class="mt-4 max-w-2xl text-lg text-slate-300">{description}</p>
+      <div class="flex flex-wrap justify-center gap-2">{categories.map((category) => <Category category={category} />)}</div>
+      <h1 class="mt-5 text-3xl font-black leading-tight text-white sm:text-4xl md:text-5xl">{title}</h1>
+      <p class="mt-4 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg">{description}</p>
       <div class="mt-5 flex flex-wrap justify-center gap-4 text-sm text-slate-400">
         {authorsData.map((authorData) => <span>{authorData.data.name}</span>)}
         <span class="flex items-center"><Icon name="tabler:calendar-event" class="mr-2 h-5 w-5" /><time datetime={pubDate.toISOString()}>{formatDate(pubDate)}</time></span>
       </div>
-      <img src={heroImage} alt={`Imagem ilustrativa para ${title}`} class="mt-8 max-h-[55vh] w-full rounded-2xl border border-white/10 object-cover" fetchpriority="high" />
+      <img src={heroImage} alt={`Imagem ilustrativa para ${title}`} class="mt-7 max-h-[48vh] w-full rounded-2xl border border-white/10 bg-[#1b2940] object-contain sm:mt-9" fetchpriority="high" />
     </div>
-    <div class="mx-auto mt-10 max-w-3xl text-base leading-8 text-slate-200 md:text-lg">
+    <div class="mx-auto mt-8 max-w-3xl text-base leading-7 text-slate-200 sm:mt-10 sm:text-lg sm:leading-8">
       {updatedDate && <p class="mb-6 text-sm italic text-slate-400">Atualizado em: <time datetime={updatedDate.toISOString()}>{formatDate(updatedDate)}</time></p>}
-      <section id="blog-post-content" class="markdown-content mx-auto"><slot /></section>
+      <section id="blog-post-content" class="markdown-content mx-auto break-words"><slot /></section>
       <hr class="my-8 border-white/15" />
-      <div class="flex justify-center"><Button variant="outline" href="/blog/" arrow="left">Voltar aos artigos</Button></div>
+      <div class="flex flex-col justify-center gap-3 sm:flex-row"><Button variant="outline" href="/blog/" arrow="left">Voltar aos artigos</Button><Button variant="primary" href="/">Voltar ao início</Button></div>
     </div>
   </article>
 </BaseLayout>
