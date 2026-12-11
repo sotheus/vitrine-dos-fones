@@ -25,6 +25,8 @@ pnpm build
 
 O fluxo de integração contínua executa a compilação de produção quando há alterações na branch de reconstrução ou em uma pull request.
 
+A publicação de produção no Cloudflare Pages está configurada para a branch `vitrine-dos-fones-reconstrucao`. Commits nessa branch devem iniciar uma nova publicação automática.
+
 ## Transparência editorial
 
 A Vitrine dos Fones não declara testes práticos que não tenham sido realizados e documentados. Imagens de banco de imagens são ilustrativas. Links de afiliado devem ser identificados junto à oferta.
