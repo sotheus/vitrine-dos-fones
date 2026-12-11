@@ -41,6 +41,7 @@ export function categorify(text: string): string {
 		"anc": "Cancelamento de ruído (ANC)",
 		"acessorios": "Acessórios",
 		"fones-para-academia": "Fones para academia",
+		"trabalho": "Trabalho e estudo",
 	};
 	return labels[slugifiedText] ?? slugifiedText.replace(/-/g, " ").replace(/\b\w/g, (letter) => letter.toUpperCase());
 }
