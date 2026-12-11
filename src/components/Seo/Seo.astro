@@ -16,7 +16,7 @@ const imageUrl = image
   description={description}
   canonical={canonicalUrl.toString()}
   openGraph={{ basic: { title, type: "website", image: imageUrl, url: canonicalUrl.toString() }, optional: { description, siteName: siteData.title }, image: { type: "image/jpeg", width: "1200", height: "800", alt: title } }}
-  twitter={{ site: "@" + siteData.author.twitter, creator: "@" + siteData.author.twitter, card: "summary_large_image", title, description, image: imageUrl }}
+  twitter={{ site: siteData.author.twitter ? "@" + siteData.author.twitter : undefined, creator: siteData.author.twitter ? "@" + siteData.author.twitter : undefined, card: "summary_large_image", title, description, image: imageUrl }}
   noindex={noindex}
   nofollow={noindex}
 />
