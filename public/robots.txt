@@ -1,1 +1,4 @@
-Sitemap: https://vitrine-dos-fones-painel.pages.dev/sitemap-index.xml
+User-agent: *
+Allow: /
+
+Sitemap: https://vitrine-dos-fones-blog.pages.dev/sitemap-index.xml

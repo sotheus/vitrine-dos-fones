@@ -7,7 +7,7 @@ import AutoImport from "astro-auto-import";
 import icon from "astro-icon";
 
 export default defineConfig({
-  site: "https://vitrine-dos-fones-painel.pages.dev",
+  site: "https://vitrine-dos-fones-blog.pages.dev",
   markdown: { shikiConfig: { theme: "dracula", wrap: true } },
   integrations: [
     AutoImport({ imports: ["@components/Admonition/Admonition.astro"] }),

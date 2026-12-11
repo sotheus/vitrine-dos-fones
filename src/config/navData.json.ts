@@ -8,5 +8,6 @@ const navConfig: navItem[] = [
   { text: "Guias de compra", link: "/categories/guias-de-compra/" },
   { text: "Tecnologia", link: "/categories/tecnologia/" },
   { text: "Sobre", link: "/sobre/" },
+  { text: "Contato", link: "/contato/" },
 ];
 export default navConfig;
