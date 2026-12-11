@@ -6,5 +6,6 @@
  */
 export const affiliateLinks = {
   qcyH3: "https://meli.la/2d9CN1p",
-  // novoFone: "",
+  jblEnduranceRace2: "https://meli.la/12qVWsJ",
+  soundcoreSportX20: "https://meli.la/1HUoqvo",
 } as const;
