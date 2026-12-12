@@ -23,11 +23,13 @@ A Vitrine dos Fones não solicita, por meio das páginas editoriais, dados sens�
 
 ## 3. Cookies e tecnologias semelhantes
 
-Cookies são pequenos arquivos armazenados no navegador. Tecnologias semelhantes, como identificadores, pixels e tags, também podem ser utilizadas para funcionamento, segurança, medição e publicidade.
+Cookies são pequenos arquivos armazenados no navegador. Tecnologias semelhantes, como identificadores, web beacons, pixels e tags, também podem ser utilizadas para funcionamento, segurança, medição e publicidade.
 
-Quando o Google AdSense estiver habilitado, o Google e seus parceiros poderão usar cookies para veicular, limitar, medir e personalizar anúncios. Esses cookies podem permitir que anúncios sejam apresentados com base em visitas anteriores do usuário a este site ou a outros sites. O uso dessas tecnologias e as informações associadas dependem das configurações do serviço, do navegador e das escolhas do visitante.
+O projeto inclui a integração do Google AdSense para verificação e eventual veiculação de anúncios após a habilitação do serviço. Quando tags de publicidade do Google são carregadas, o Google e seus parceiros podem receber informações técnicas, inclusive endereço IP e identificadores, e utilizar cookies ou tecnologias semelhantes para veicular, limitar, medir e personalizar anúncios. Isso pode ocorrer conforme os recursos e as configurações do serviço, inclusive em situações em que a página não apresenta um anúncio visível.
 
-O Google explica como utiliza cookies na publicidade em [Como o Google AdSense usa cookies](https://support.google.com/adsense/answer/7549925?hl=pt-BR). O visitante também pode consultar a [Política de Privacidade do Google](https://policies.google.com/privacy).
+Os cookies de publicidade podem permitir que anúncios sejam apresentados com base em visitas anteriores do usuário a este site ou a outros sites. O uso dessas tecnologias e as informações associadas dependem das configurações do serviço, do navegador e das escolhas do visitante.
+
+O Google explica como utiliza cookies na publicidade em [Como o Google AdSense usa cookies](https://support.google.com/adsense/answer/7549925?hl=pt-BR). O visitante também pode consultar a [Política de Privacidade do Google](https://policies.google.com/privacy) e [como o Google usa dados quando você utiliza sites ou apps de parceiros](https://policies.google.com/technologies/partner-sites).
 
 ## 4. Links de afiliados e sites de terceiros
 
@@ -37,9 +39,9 @@ A Vitrine dos Fones poderá receber uma comissão por compras qualificadas reali
 
 ## 5. Publicidade do Google e de terceiros
 
-Este site poderá utilizar o Google AdSense para exibir anúncios. Quando esse serviço estiver ativo, o Google e fornecedores terceiros poderão utilizar cookies, identificadores ou tecnologias semelhantes para exibir anúncios, evitar a repetição excessiva de anúncios, medir resultados e, conforme as configurações aplicáveis, personalizar a publicidade.
+Este site poderá utilizar o Google AdSense para exibir anúncios. Quando esse serviço estiver ativo, o Google e fornecedores terceiros poderão utilizar cookies, identificadores, web beacons e endereços IP para exibir anúncios, evitar a repetição excessiva de anúncios, medir resultados e, conforme as configurações aplicáveis, personalizar a publicidade.
 
-Terceiros, incluindo o Google, podem usar cookies para veicular anúncios com base em visitas anteriores do usuário a este site ou a outros sites. O Google e seus parceiros podem utilizar informações de navegação associadas a essas tecnologias para selecionar e medir anúncios, conforme as políticas e configurações aplicáveis.
+Terceiros, incluindo o Google, podem colocar e ler cookies no navegador dos visitantes ou utilizar web beacons e endereços IP para coletar informações como resultado da veiculação de anúncios neste site. Os cookies de publicidade podem ser utilizados para apresentar anúncios com base em visitas anteriores do usuário a este site ou a outros sites.
 
 O visitante pode gerenciar a personalização de anúncios nas [Configurações de anúncios do Google](https://adssettings.google.com/). Também pode consultar opções de desativação de publicidade personalizada de terceiros em [www.aboutads.info](https://www.aboutads.info/).
 
