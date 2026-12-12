@@ -1,13 +1,13 @@
 ---
 title: "Política de Privacidade"
-description: "Saiba como a Vitrine dos Fones trata informações de navegação, links externos e dados pessoais."
+description: "Saiba como a Vitrine dos Fones trata informações de navegação, cookies, publicidade, links externos e dados pessoais."
 ---
 
 # Política de Privacidade
 
-**Última atualização: 11 de dezembro de 2026**
+**Última atualização: 12 de dezembro de 2026**
 
-A Vitrine dos Fones respeita a privacidade dos visitantes. Esta página explica, de forma transparente, quais informações podem ser tratadas durante a navegação e como entrar em contato conosco.
+A Vitrine dos Fones respeita a privacidade dos visitantes. Esta página explica quais informações podem ser tratadas durante a navegação, inclusive por serviços de publicidade e terceiros, e como entrar em contato conosco.
 
 ## 1. Sobre este site
 
@@ -17,13 +17,17 @@ A Vitrine dos Fones é um projeto editorial independente sobre fones de ouvido, 
 
 Ao acessar um site, informações técnicas podem ser processadas pela infraestrutura responsável pela hospedagem e pela entrega das páginas, como endereço IP, tipo de navegador, dispositivo, data, horário e páginas solicitadas. Esses registros podem ser utilizados para segurança, diagnóstico, prevenção de abuso e funcionamento do serviço, conforme as práticas e políticas do provedor de infraestrutura.
 
-A Vitrine dos Fones não solicita, por meio das páginas editoriais, dados sensíveis dos visitantes. Se futuramente forem adicionados formulários, comentários, ferramentas de análise ou outros recursos que coletem dados, esta política deverá ser atualizada para explicar seu funcionamento.
+Quando recursos de terceiros, como publicidade, estiverem habilitados, esses fornecedores também poderão receber informações técnicas sobre o navegador e a interação com suas tecnologias, de acordo com suas próprias políticas.
+
+A Vitrine dos Fones não solicita, por meio das páginas editoriais, dados sensíveis dos visitantes. Se forem adicionados formulários, comentários, ferramentas de análise ou outros recursos que coletem dados, esta política será atualizada para explicar seu funcionamento.
 
 ## 3. Cookies e tecnologias semelhantes
 
-O provedor de hospedagem, recursos incorporados ou serviços de terceiros eventualmente utilizados podem empregar cookies ou tecnologias semelhantes para funcionamento, segurança, medição ou personalização. A utilização concreta depende dos recursos efetivamente habilitados no site.
+Cookies são pequenos arquivos armazenados no navegador. Tecnologias semelhantes, como identificadores e pixels, também podem ser utilizadas para funcionamento, segurança, medição e publicidade.
 
-Caso sejam ativados serviços de publicidade ou análise que utilizem cookies, esta política será atualizada com as informações pertinentes e serão adotados os mecanismos de informação e consentimento exigidos pela legislação aplicável.
+Quando o Google AdSense estiver habilitado, o Google e seus parceiros poderão usar cookies para veicular, limitar, medir e personalizar anúncios. Esses cookies podem permitir que anúncios sejam apresentados com base em visitas anteriores do usuário a este site ou a outros sites. O uso dessas tecnologias e as informações associadas dependem das configurações do serviço, do navegador e das escolhas do visitante.
+
+O Google explica como utiliza cookies na publicidade em [Como o Google AdSense usa cookies](https://support.google.com/adsense/answer/7549925?hl=pt-BR). O visitante também pode consultar a [Política de Privacidade do Google](https://policies.google.com/privacy).
 
 ## 4. Links de afiliados e sites de terceiros
 
@@ -31,13 +35,19 @@ Alguns artigos podem conter links de afiliados. Ao clicar em um desses links, vo
 
 A Vitrine dos Fones poderá receber uma comissão por compras qualificadas realizadas por meio de determinados links, sem custo adicional ao consumidor. A presença de um link afiliado não substitui a necessidade de conferir preço, vendedor, garantia, frete e condições de devolução.
 
-## 5. Publicidade
+## 5. Publicidade do Google e de terceiros
 
-Se anúncios de terceiros, inclusive do Google AdSense, forem habilitados no futuro, os respectivos fornecedores poderão utilizar cookies ou identificadores para exibir, limitar, medir ou personalizar anúncios, conforme as configurações e políticas aplicáveis. As informações específicas sobre os serviços efetivamente utilizados serão acrescentadas a esta política antes ou no momento de sua ativação.
+Este site poderá utilizar o Google AdSense para exibir anúncios. Quando esse serviço estiver ativo, o Google e fornecedores terceiros poderão utilizar cookies, identificadores ou tecnologias semelhantes para exibir anúncios, evitar a repetição excessiva de anúncios, medir resultados e, conforme as configurações aplicáveis, personalizar a publicidade.
+
+Terceiros, incluindo o Google, podem usar cookies para veicular anúncios com base em visitas anteriores do usuário a este site ou a outros sites. O Google e seus parceiros podem utilizar informações de navegação associadas a esses cookies para selecionar e medir anúncios, conforme as políticas e configurações aplicáveis.
+
+O visitante pode gerenciar a personalização de anúncios nas [Configurações de anúncios do Google](https://adssettings.google.com/). Também pode consultar opções de desativação de publicidade personalizada de terceiros em [www.aboutads.info](https://www.aboutads.info/).
+
+Mais informações estão disponíveis na documentação do Google sobre [conteúdo obrigatório para publishers](https://support.google.com/adsense/answer/1348695?hl=pt-BR) e sobre [cookies do AdSense](https://support.google.com/adsense/answer/7549925?hl=pt-BR).
 
 ## 6. Seus direitos
 
-Nos termos da legislação aplicável, incluindo a Lei Geral de Proteção de Dados Pessoais (LGPD), você pode solicitar informações sobre eventual tratamento de dados pessoais relacionado à Vitrine dos Fones, bem como exercer os direitos cabíveis. A solicitação pode ser enviada pelo endereço de contato indicado nesta página.
+Nos termos da legislação aplicável, incluindo a Lei Geral de Proteção de Dados Pessoais (LGPD), você pode solicitar informações sobre eventual tratamento de dados pessoais realizado pela Vitrine dos Fones e exercer os direitos cabíveis. A solicitação pode ser enviada pelo endereço de contato indicado nesta página. Dados tratados diretamente por fornecedores independentes também podem estar sujeitos às políticas e aos canais desses fornecedores.
 
 ## 7. Segurança e alterações
 
