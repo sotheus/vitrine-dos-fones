@@ -25,8 +25,8 @@ Podemos informar no próprio artigo ou próximo ao link quando houver relação 
 
 ## Publicidade
 
-A Vitrine dos Fones poderá exibir publicidade de terceiros, caso esse recurso seja implementado. Anúncios, quando presentes, devem ser diferenciados do conteúdo editorial. A exibição de publicidade não representa, por si só, endosso editorial a uma marca ou produto.
+A Vitrine dos Fones poderá exibir publicidade de terceiros, inclusive por meio do Google AdSense, quando esse recurso estiver habilitado. Os anúncios devem ser visualmente diferenciados do conteúdo editorial. A presença de um anúncio não representa recomendação, avaliação ou endosso editorial da marca, loja ou produto anunciado.
 
-Para entender o uso de dados e tecnologias relacionadas ao funcionamento do site e à publicidade, consulte nossa [Política de Privacidade](/privacy-policy/).
+Serviços de publicidade, incluindo o Google e seus parceiros, podem utilizar cookies e tecnologias semelhantes para veicular, limitar, medir e, conforme as configurações aplicáveis, personalizar anúncios. O visitante pode gerenciar a personalização na página de [Configurações de anúncios do Google](https://adssettings.google.com/). Para mais detalhes sobre cookies, dados de navegação e publicidade, consulte nossa [Política de Privacidade](/privacy-policy/).
 
-**Última atualização: 11 de dezembro de 2026.**
+**Última atualização: 12 de dezembro de 2026.**
