@@ -23,7 +23,7 @@ A Vitrine dos Fones não solicita, por meio das páginas editoriais, dados sens�
 
 ## 3. Cookies e tecnologias semelhantes
 
-Cookies são pequenos arquivos armazenados no navegador. Tecnologias semelhantes, como identificadores e pixels, também podem ser utilizadas para funcionamento, segurança, medição e publicidade.
+Cookies são pequenos arquivos armazenados no navegador. Tecnologias semelhantes, como identificadores, pixels e tags, também podem ser utilizadas para funcionamento, segurança, medição e publicidade.
 
 Quando o Google AdSense estiver habilitado, o Google e seus parceiros poderão usar cookies para veicular, limitar, medir e personalizar anúncios. Esses cookies podem permitir que anúncios sejam apresentados com base em visitas anteriores do usuário a este site ou a outros sites. O uso dessas tecnologias e as informações associadas dependem das configurações do serviço, do navegador e das escolhas do visitante.
 
@@ -39,7 +39,7 @@ A Vitrine dos Fones poderá receber uma comissão por compras qualificadas reali
 
 Este site poderá utilizar o Google AdSense para exibir anúncios. Quando esse serviço estiver ativo, o Google e fornecedores terceiros poderão utilizar cookies, identificadores ou tecnologias semelhantes para exibir anúncios, evitar a repetição excessiva de anúncios, medir resultados e, conforme as configurações aplicáveis, personalizar a publicidade.
 
-Terceiros, incluindo o Google, podem usar cookies para veicular anúncios com base em visitas anteriores do usuário a este site ou a outros sites. O Google e seus parceiros podem utilizar informações de navegação associadas a esses cookies para selecionar e medir anúncios, conforme as políticas e configurações aplicáveis.
+Terceiros, incluindo o Google, podem usar cookies para veicular anúncios com base em visitas anteriores do usuário a este site ou a outros sites. O Google e seus parceiros podem utilizar informações de navegação associadas a essas tecnologias para selecionar e medir anúncios, conforme as políticas e configurações aplicáveis.
 
 O visitante pode gerenciar a personalização de anúncios nas [Configurações de anúncios do Google](https://adssettings.google.com/). Também pode consultar opções de desativação de publicidade personalizada de terceiros em [www.aboutads.info](https://www.aboutads.info/).
 
