@@ -45,7 +45,7 @@ Terceiros, incluindo o Google, podem colocar e ler cookies no navegador dos visi
 
 O visitante pode gerenciar a personalização de anúncios nas [Configurações de anúncios do Google](https://adssettings.google.com/). Também pode consultar opções de desativação de publicidade personalizada de terceiros em [www.aboutads.info](https://www.aboutads.info/).
 
-Mais informações estão disponíveis na documentação do Google sobre [conteúdo obrigatório para publishers](https://support.google.com/adsense/answer/1348695?hl=pt-BR) e sobre [cookies do AdSense](https://support.google.com/adsense/answer/7549925?hl=pt-BR).
+Para o tráfego brasileiro, o Google mantém uma [lista de fornecedores de tecnologia de anúncios certificados para a LGPD](https://support.google.com/adsense/answer/9931967?hl=pt-BR). A relação de fornecedores efetivamente aplicável pode variar conforme as configurações da conta e as opções de publicidade utilizadas; o publisher pode consultá-la no próprio AdSense. Mais informações estão disponíveis na documentação do Google sobre [conteúdo obrigatório para publishers](https://support.google.com/adsense/answer/1348695?hl=pt-BR) e sobre [cookies do AdSense](https://support.google.com/adsense/answer/7549925?hl=pt-BR).
 
 ## 6. Seus direitos
 
