@@ -1,39 +1,25 @@
 export interface SiteDataProps {
-	name: string;
-	title: string;
-	description: string;
-	useViewTransitions?: boolean; // defaults to false. Set to true to enable some Astro 3.0 view transitions
-	author: {
-		name: string;
-		email: string;
-		twitter: string; // used for twitter cards when sharing a blog post on twitter
-	};
-	defaultImage: {
-		src: string;
-		alt: string;
-	};
+  name: string;
+  title: string;
+  description: string;
+  useViewTransitions?: boolean;
+  author: { name: string; email: string; twitter: string };
+  defaultImage: { src: string; alt: string };
 }
 
-// Update this file with your site specific information
 const siteData: SiteDataProps = {
-	name: "Blogsmith",
-	// Your website's title and description (meta fields)
-	title: "Blogsmith - a beautiful starter blog template using Astro and Tailwind CSS",
-	description:
-		"Get your new blog website up and running quickly with our beautiful website theme designed using Astro and Tailwind CSS. Perfect for freelancers, developers, startups, and personal use.",
-	useViewTransitions: true,
-	// Your information!
-	author: {
-		name: "Cosmic Themes",
-		email: "creator@cosmicthemes.com",
-		twitter: "Cosmic_Themes",
-	},
-
-	// default image for meta tags if the page doesn't have an image already
-	defaultImage: {
-		src: "/images/cosmic-themes-logo.jpg",
-		alt: "Blogsmith logo",
-	},
+  name: "Vitrine dos Fones",
+  title: "Vitrine dos Fones | O melhor áudio pelo preço certo",
+  description: "Guias de compra, comparativos e informações claras para escolher fones de ouvido com bom custo-benefício.",
+  useViewTransitions: true,
+  author: {
+    name: "Equipe Vitrine dos Fones",
+    email: "",
+    twitter: "",
+  },
+  defaultImage: {
+    src: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=85",
+    alt: "Fone de ouvido sobre fundo neutro — imagem ilustrativa",
+  },
 };
-
 export default siteData;

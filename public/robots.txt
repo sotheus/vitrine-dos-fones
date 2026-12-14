@@ -1,1 +1,4 @@
-Sitemap: https://blogsmithfree.cosmicthemes.com/sitemap-index.xml
+User-agent: *
+Allow: /
+
+Sitemap: https://vitrine-dos-fones-blog.pages.dev/sitemap-index.xml

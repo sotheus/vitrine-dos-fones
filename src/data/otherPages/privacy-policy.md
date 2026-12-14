@@ -1,49 +1,50 @@
 ---
-title: Privacy Policy
-description: Example privacy policy for Blogsmith! The best starter blog template for Astro.
+title: "Política de Privacidade"
+description: "Saiba como a Vitrine dos Fones trata informações de navegação, links externos e dados pessoais."
 ---
 
-_Last updated on Sep 9, 2023_
+# Política de Privacidade
 
-This privacy policy sets out how Example LLC collects, processes, and uses your Personal Information through your use of our Services.
+**Última atualização: 11 de dezembro de 2026**
 
-**This is purely for example. Please consult a lawyer for your own privacy policy.**
+A Vitrine dos Fones respeita a privacidade dos visitantes. Esta página explica, de forma transparente, quais informações podem ser tratadas durante a navegação e como entrar em contato conosco.
 
-## Personal Information Collection
+## 1. Sobre este site
 
-We only collect and use Personal Information to the extent necessary to provide you with the Services. We collect Personal Information for the Website to provide you with a better online experience.
+A Vitrine dos Fones é um projeto editorial independente sobre fones de ouvido, áudio, guias de compra e tecnologias relacionadas. Nosso endereço de contato é [vitrinedosfones@gmail.com](mailto:vitrinedosfones@gmail.com).
 
-## Personal Information Retention
+## 2. Informações de navegação
 
-We keep Personal Information for the shortest time necessary to provide you with Services and to meet all our legal and compliance obligations. To determine this retention period, we take into account (i) the nature of the Personal Information gathered; and (ii) the nature of our legal and compliance obligations. All Personal Information no longer required by us is destroyed and/or erased.
+Ao acessar um site, informações técnicas podem ser processadas pela infraestrutura responsável pela hospedagem e pela entrega das páginas, como endereço IP, tipo de navegador, dispositivo, data, horário e páginas solicitadas. Esses registros podem ser utilizados para segurança, diagnóstico, prevenção de abuso e funcionamento do serviço, conforme as práticas e políticas do provedor de infraestrutura.
 
-## Personal Data from Third Parties
+A Vitrine dos Fones não solicita, por meio das páginas editoriais, dados sensíveis dos visitantes. Se futuramente forem adicionados formulários, comentários, ferramentas de análise ou outros recursos que coletem dados, esta política deverá ser atualizada para explicar seu funcionamento.
 
-We may, from time to time, obtain Personal Information from third parties to enable us to better tailor our Services to you (Third Party Personal Information). When we obtain Third Party Personal Information, we will notify you within one month. If we use or share Third Party Personal Information, we will notify you immediately.
+## 3. Cookies e tecnologias semelhantes
 
-## Your Rights
+O provedor de hospedagem, recursos incorporados ou serviços de terceiros eventualmente utilizados podem empregar cookies ou tecnologias semelhantes para funcionamento, segurança, medição ou personalização. A utilização concreta depende dos recursos efetivamente habilitados no site.
 
-With respect to Personal Information we hold, you have the following rights:
+Caso sejam ativados serviços de publicidade ou análise que utilizem cookies, esta política será atualizada com as informações pertinentes e serão adotados os mecanismos de informação e consentimento exigidos pela legislação aplicável.
 
-- Access: You may request from us access to your data that we hold on you.
-- Rectification: If the data we hold on you is inaccurate, you may request that we correct it. If the data we hold is incomplete, you may request that we complete it.
-- Erasure: Subject to certain conditions, you may request that we erase all of the data we hold on you.
-- Restrictions: Subject to certain conditions, you may request that we restrict the processing of data we hold on you.
-- Portability: Subject to certain conditions, you may request that we transfer all the data we hold on you to a third party (including yourself).
-- Objection: Subject to certain conditions, you may object to our processing of your data.
+## 4. Links de afiliados e sites de terceiros
 
-## Minors
+Alguns artigos podem conter links de afiliados. Ao clicar em um desses links, você será direcionado ao site de outra empresa, como uma loja ou marketplace. A navegação, a compra, os pagamentos, os cookies e o tratamento de dados nesse ambiente são regidos pelas políticas do próprio terceiro.
 
-We do not knowingly collect information on children under the age of 16 (“Child”). If you become aware that a Child has provided us with Personal Information, please contact us. If we become aware that we have collected Personal Information from a Child without their parent's verifiable authorization to access our Services, we will take steps to remove that information from our servers.
+A Vitrine dos Fones poderá receber uma comissão por compras qualificadas realizadas por meio de determinados links, sem custo adicional ao consumidor. A presença de um link afiliado não substitui a necessidade de conferir preço, vendedor, garantia, frete e condições de devolução.
 
-## Third Party Links
+## 5. Publicidade
 
-Our website contains links to other third-party websites not owned or managed by Example LLC. This privacy policy applies to this website only. If you click a link to a third-party website, the privacy policy of that website will apply. We highly recommend that you read the privacy policies of other websites as they may be different from ours.
+Se anúncios de terceiros, inclusive do Google AdSense, forem habilitados no futuro, os respectivos fornecedores poderão utilizar cookies ou identificadores para exibir, limitar, medir ou personalizar anúncios, conforme as configurações e políticas aplicáveis. As informações específicas sobre os serviços efetivamente utilizados serão acrescentadas a esta política antes ou no momento de sua ativação.
 
-## Merger, acquisition, or asset sale
+## 6. Seus direitos
 
-If Example LLC is involved in a merger, acquisition, or asset sale, your Personal Information may be transferred.
+Nos termos da legislação aplicável, incluindo a Lei Geral de Proteção de Dados Pessoais (LGPD), você pode solicitar informações sobre eventual tratamento de dados pessoais relacionado à Vitrine dos Fones, bem como exercer os direitos cabíveis. A solicitação pode ser enviada pelo endereço de contato indicado nesta página.
 
-## Contact us
+## 7. Segurança e alterações
 
-If you have any questions or suggestions about our privacy policy or want to know more information about Personal Information we hold, please contact us at support@example.com.
+Adotamos cuidados razoáveis para manter o site disponível e reduzir riscos de acesso indevido. Nenhum serviço conectado à internet pode garantir segurança absoluta.
+
+Esta política poderá ser atualizada para refletir mudanças no site, em seus recursos ou nas obrigações legais. A data da última atualização será indicada no início da página.
+
+## 8. Contato
+
+Para dúvidas ou solicitações relacionadas à privacidade, escreva para [vitrinedosfones@gmail.com](mailto:vitrinedosfones@gmail.com).
